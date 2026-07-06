@@ -19,12 +19,9 @@ const showcaseItems = [
 </script>
 
 <template>
+
   <div class="button-st1">
-    <article
-      v-for="item in showcaseItems"
-      :key="item.id"
-      class="showcase-card"
-    >
+    <article v-for="item in showcaseItems" :key="item.id" class="showcase-card">
       <div class="card-header">
         <h2>{{ item.title }}</h2>
         <p>{{ item.description }}</p>
