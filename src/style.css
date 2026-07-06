@@ -1,0 +1,137 @@
+:root,
+:root[data-theme='light'] {
+  font-family: Inter, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light;
+  color: #090909;
+  background: #e8e8e8;
+  --app-text: #090909;
+  --app-text-muted: #6f6f6f;
+  --app-text-soft: #444444;
+  --app-bg: #e8e8e8;
+  --panel-bg: rgba(255, 255, 255, 0.4);
+  --panel-shadow: 18px 18px 36px #cccccc, -18px -18px 36px #ffffff;
+  --sidebar-bg: rgba(255, 255, 255, 0.45);
+  --menu-bg: #e8e8e8;
+  --menu-shadow: 8px 8px 16px #cecece, -8px -8px 16px #ffffff;
+  --menu-shadow-active: inset 4px 4px 10px #cecece, inset -4px -4px 10px #ffffff;
+  --button-light-bg: #e8e8e8;
+  --button-light-border: #e8e8e8;
+  --button-light-shadow: 6px 6px 12px #c5c5c5, -6px -6px 12px #ffffff;
+  --button-light-shadow-inset: inset 4px 4px 12px #c5c5c5, inset -4px -4px 12px #ffffff;
+  --button-light-text: #090909;
+  --button-light-text-active: #666666;
+  --button-dark-bg: #212121;
+  --button-dark-border: #212121;
+  --button-dark-shadow: 6px 6px 12px #000000, -6px -6px 12px #2f2f2f;
+  --button-dark-shadow-inset: inset 4px 4px 12px #000000, inset -4px -4px 12px #1f1f1f;
+  --button-dark-text: #ffffff;
+  --toggle-track-bg: #e8e8e8;
+  --toggle-track-shadow: inset 4px 4px 10px #c8c8c8, inset -4px -4px 10px #ffffff;
+  --toggle-thumb-bg: #f4f4f4;
+  --toggle-thumb-text: #4a4a4a;
+  --toggle-thumb-shadow: 5px 5px 12px #cbcbcb, -5px -5px 12px #ffffff;
+  --toggle-track-active-bg: #212121;
+  --toggle-track-active-shadow: inset 4px 4px 10px #111111, inset -4px -4px 10px #2f2f2f;
+  --toggle-thumb-active-bg: #2e2e2e;
+  --toggle-thumb-active-text: #ffffff;
+  --toggle-thumb-active-shadow: 5px 5px 12px #121212, -5px -5px 12px #3a3a3a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]),
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+    color: #f3f3f3;
+    background: #1b1b1b;
+    --app-text: #f3f3f3;
+    --app-text-muted: #a6a6a6;
+    --app-text-soft: #d0d0d0;
+    --app-bg: #1b1b1b;
+    --panel-bg: rgba(37, 37, 37, 0.92);
+    --panel-shadow: 18px 18px 36px #111111, -18px -18px 36px #252525;
+    --sidebar-bg: rgba(34, 34, 34, 0.96);
+    --menu-bg: #242424;
+    --menu-shadow: 8px 8px 16px #141414, -8px -8px 16px #303030;
+    --menu-shadow-active: inset 4px 4px 10px #141414, inset -4px -4px 10px #303030;
+    --button-light-bg: #2a2a2a;
+    --button-light-border: #2a2a2a;
+    --button-light-shadow: 6px 6px 12px #141414, -6px -6px 12px #363636;
+    --button-light-shadow-inset: inset 4px 4px 12px #141414, inset -4px -4px 12px #363636;
+    --button-light-text: #f1f1f1;
+    --button-light-text-active: #9f9f9f;
+    --button-dark-bg: #121212;
+    --button-dark-border: #121212;
+    --button-dark-shadow: 6px 6px 12px #090909, -6px -6px 12px #1b1b1b;
+    --button-dark-shadow-inset: inset 4px 4px 12px #080808, inset -4px -4px 12px #1d1d1d;
+    --button-dark-text: #ffffff;
+    --toggle-track-bg: #2a2a2a;
+    --toggle-track-shadow: inset 4px 4px 10px #171717, inset -4px -4px 10px #353535;
+    --toggle-thumb-bg: #333333;
+    --toggle-thumb-text: #f0f0f0;
+    --toggle-thumb-shadow: 5px 5px 12px #161616, -5px -5px 12px #3a3a3a;
+    --toggle-track-active-bg: #101010;
+    --toggle-track-active-shadow: inset 4px 4px 10px #090909, inset -4px -4px 10px #1b1b1b;
+    --toggle-thumb-active-bg: #f0f0f0;
+    --toggle-thumb-active-text: #151515;
+    --toggle-thumb-active-shadow: 5px 5px 12px #0f0f0f, -5px -5px 12px #2f2f2f;
+  }
+}
+
+:root[data-theme='dark'] {
+    color-scheme: dark;
+    color: #f3f3f3;
+    background: #1b1b1b;
+    --app-text: #f3f3f3;
+    --app-text-muted: #a6a6a6;
+    --app-text-soft: #d0d0d0;
+    --app-bg: #1b1b1b;
+    --panel-bg: rgba(37, 37, 37, 0.92);
+    --panel-shadow: 18px 18px 36px #111111, -18px -18px 36px #252525;
+    --sidebar-bg: rgba(34, 34, 34, 0.96);
+    --menu-bg: #242424;
+    --menu-shadow: 8px 8px 16px #141414, -8px -8px 16px #303030;
+    --menu-shadow-active: inset 4px 4px 10px #141414, inset -4px -4px 10px #303030;
+    --button-light-bg: #2a2a2a;
+    --button-light-border: #2a2a2a;
+    --button-light-shadow: 6px 6px 12px #141414, -6px -6px 12px #363636;
+    --button-light-shadow-inset: inset 4px 4px 12px #141414, inset -4px -4px 12px #363636;
+    --button-light-text: #f1f1f1;
+    --button-light-text-active: #9f9f9f;
+    --button-dark-bg: #121212;
+    --button-dark-border: #121212;
+    --button-dark-shadow: 6px 6px 12px #090909, -6px -6px 12px #1b1b1b;
+    --button-dark-shadow-inset: inset 4px 4px 12px #080808, inset -4px -4px 12px #1d1d1d;
+    --button-dark-text: #ffffff;
+    --toggle-track-bg: #2a2a2a;
+    --toggle-track-shadow: inset 4px 4px 10px #171717, inset -4px -4px 10px #353535;
+    --toggle-thumb-bg: #333333;
+    --toggle-thumb-text: #f0f0f0;
+    --toggle-thumb-shadow: 5px 5px 12px #161616, -5px -5px 12px #3a3a3a;
+    --toggle-track-active-bg: #101010;
+    --toggle-track-active-shadow: inset 4px 4px 10px #090909, inset -4px -4px 10px #1b1b1b;
+    --toggle-thumb-active-bg: #f0f0f0;
+    --toggle-thumb-active-text: #151515;
+    --toggle-thumb-active-shadow: 5px 5px 12px #0f0f0f, -5px -5px 12px #2f2f2f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  color: var(--app-text);
+  background: var(--app-bg);
+}
